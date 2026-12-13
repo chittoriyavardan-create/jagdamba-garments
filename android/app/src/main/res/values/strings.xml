@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Jagdamba Garments</string>
+    <string name="title_activity_main">Jagdamba Garments</string>
+    <string name="package_name">com.jagdambagarments.app</string>
+    <string name="custom_url_scheme">com.jagdambagarments.app</string>
+</resources>

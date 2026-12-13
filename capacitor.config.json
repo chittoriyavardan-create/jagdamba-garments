@@ -1,0 +1,12 @@
+{
+  "appId": "com.jagdambagarments.app",
+  "appName": "Jagdamba Garments",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#1f4e3d",
+    "allowMixedContent": false
+  }
+}
